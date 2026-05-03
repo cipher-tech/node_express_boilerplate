@@ -54,7 +54,7 @@
     "sequelize-cli": "^6.4.1",
     "webpack": "^5.70.0",
     "webpack-cli": "^4.9.2",
-    "webpack-dev-server": "^4.7.4",
+    "webpack-dev-server": "^5.2.3",
     "webpack-node-externals": "^3.0.0"
   },
   "dependencies": {
@@ -67,12 +67,12 @@
     "file-stream-rotator": "^0.6.1",
     "http-status-codes": "^2.2.0",
     "joi": "^17.6.0",
-    "jsonwebtoken": "^8.5.1",
+    "jsonwebtoken": "^9.0.3",
     "morgan": "^1.10.0",
     "pg": "^8.7.3",
     "pg-hstore": "^2.3.4",
     "sequelize": "^6.17.0",
-    "uuid": "^8.3.2",
+    "uuid": "^14.0.0",
     "winston": "^3.6.0",
     "winston-papertrail": "^1.0.5"
   },
